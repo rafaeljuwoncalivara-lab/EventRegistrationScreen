@@ -9,7 +9,7 @@
         android:id="@+id/txtTitle"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Event Registration"
+        android:text="@string/event_registration_title"
         android:textSize="24sp"
         android:textStyle="bold"
         android:layout_alignParentTop="true" />
@@ -18,8 +18,7 @@
         android:id="@+id/txtEmailLabel"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Student Email"
-        android:labelFor="@id/editEmail"
+        android:text="@string/hint_student_email"
         android:layout_below="@id/txtTitle"
         android:layout_marginTop="20dp" />
 
@@ -27,15 +26,17 @@
         android:id="@+id/editEmail"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:hint="Enter your student email"
+        android:autofillHints="emailAddress"
+        android:hint="@string/hint_student_email"
         android:inputType="textEmailAddress"
+        android:minHeight="48dp"
         android:layout_below="@id/txtEmailLabel" />
 
     <TextView
         android:id="@+id/txtStatus"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Not registered yet"
+        android:text="@string/status_not_registered"
         android:layout_below="@id/editEmail"
         android:layout_marginTop="16dp" />
 
@@ -43,7 +44,7 @@
         android:id="@+id/btnRegister"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Register"
+        android:text="@string/action_register"
         android:layout_below="@id/txtStatus"
         android:layout_alignParentEnd="true"
         android:layout_marginTop="12dp" />
