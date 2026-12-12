@@ -1,3 +1,17 @@
 <resources>
     <string name="app_name">Event Registration Screen</string>
+    <string name="event_registration_title">Event Registration</string>
+    <string name="hint_full_name">Full name</string>
+    <string name="hint_student_email">Student email</string>
+    <string name="status_not_registered">Not registered yet</string>
+    <string name="action_register">Register</string>
+    <string name="error_enter_full_name">Enter your full name first.</string>
+    <string name="error_enter_student_email">Enter your student email first.</string>
+    <string name="registered_prefix">Registered: </string>
+    <string name="registered_name_format">Registered: %1$s</string>
+    <string name="fallback_name_not_provided">Name not provided</string>
+    <string name="fallback_email_not_provided">Email not provided</string>
+    <string name="action_share">Share</string>
+    <string name="share_chooser_title">Share registration</string>
+    <string name="error_no_share_app">No app available to share.</string>
 </resources>
